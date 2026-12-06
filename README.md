@@ -3,7 +3,7 @@ Campus Hostel Room Booking &amp; Maintenance Portal built by Group Eight (8) for
 
 # Campus Hostel Room Booking & Maintenance Portal (HostelHub)
 
-**Course:** ICT353 – Software Engineering (Level 300, BSc Information Technology)  
+**Course:** ICT353 – Software Engineering (Level 300, BSc Information Technology Education)  
 **Team:** Group Eight
 
 ## Project Overview
